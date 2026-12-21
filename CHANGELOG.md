@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3 — 2026-12-21
+
+- Redraw the Zalo color and outline icons from scratch, replacing artwork that matched a third-party icon set. Zalo is a trademark of its owner.
+
 ## 0.3.2 — 2026-11-18
 
 - Add Zalo (color and outline), Davish app, Adobe and macOS traffic-light icons to the Davis pack.
